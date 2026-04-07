@@ -1,0 +1,15 @@
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.GeneratedMSBuildEditorConfig.editorconfig
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.AssemblyInfoInputs.cache
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.AssemblyInfo.cs
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.csproj.CoreCompileInputs.cache
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.sourcelink.json
+G:\Modules3KURS\laba7modules\bin\Debug\net8.0\laba7modules.exe
+G:\Modules3KURS\laba7modules\bin\Debug\net8.0\laba7modules.deps.json
+G:\Modules3KURS\laba7modules\bin\Debug\net8.0\laba7modules.runtimeconfig.json
+G:\Modules3KURS\laba7modules\bin\Debug\net8.0\laba7modules.dll
+G:\Modules3KURS\laba7modules\bin\Debug\net8.0\laba7modules.pdb
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.dll
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\refint\laba7modules.dll
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.pdb
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\laba7modules.genruntimeconfig.cache
+G:\Modules3KURS\laba7modules\obj\Debug\net8.0\ref\laba7modules.dll
